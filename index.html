@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GARCIA SUBLIME</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Fuente Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Cabecera / Navbar -->
+  <header>
+    <div class="container">
+      <h1>GARCIA SUBLIME</h1>
+      <nav>
+        <ul>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sección principal -->
+  <section class="hero">
+    <div class="container">
+      <h2>Personaliza tazas, playeras, llaveros y más</h2>
+      <p>Transforma tus ideas en productos únicos y originales</p>
+      <button id="btnContacto">Contáctanos</button>
+    </div>
+  </section>
+
+  <!-- Sección de productos -->
+  <section id="productos">
+    <div class="container">
+      <h2>Nuestros Productos</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="taza.jpg" alt="Tazas">
+          <h3>Tazas Personalizadas</h3>
+        </div>
+        <div class="card">
+          <img src="playera.jpg" alt="Playeras">
+          <h3>Playeras Sublimadas</h3>
+        </div>
+        <div class="card">
+          <img src="llavero.jpg" alt="Llaveros">
+          <h3>Llaveros Creativos</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- Sección de contacto -->
+  <section id="contacto" class="contact">
+    <div class="container">
+      <h2>Contacto</h2>
+      <p>Escríbenos y hacemos tu producto soñado realidad</p>
+      <form id="contactForm">
+        <input type="text" id="nombre" placeholder="Tu nombre" required>
+        <input type="email" id="email" placeholder="Tu correo" required>
+        <textarea id="mensaje" placeholder="Tu mensaje" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  
